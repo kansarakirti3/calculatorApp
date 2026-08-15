@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#15171C"
+    android:padding="4dp">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#15171C"
+        app:titleTextColor="#FFFFFF"
+        app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Dark" />
+
+    <!-- Display Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="bottom|end"
+        android:paddingBottom="8dp"
+        android:paddingEnd="16dp">
+
+        <TextView
+            android:id="@+id/tvExpression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text=""
+            android:textSize="22sp"
+            android:textColor="#AAAAAA"
+            android:maxLines="1"
+            android:ellipsize="start" />
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="0"
+            android:textSize="48sp"
+            android:textColor="#FFFFFF"
+            android:maxLines="1"
+            android:ellipsize="start" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <!-- Scientific Keypad Wrapper -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnSin" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="sin" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnCos" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="cos" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnTan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="tan" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnLog" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="log" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnLn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="ln" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnPi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="π" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnSqrt" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="√" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnSquare" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="x²" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnFact" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="!" android:textColor="#FFFFFF" android:textSize="20sp" android:textAllCaps="false" />
+            </LinearLayout>
+             <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <!-- filler -->
+                 <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="3"/>
+             </LinearLayout>
+             <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <!-- filler -->
+                 <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="3"/>
+             </LinearLayout>
+        </LinearLayout>
+
+        <!-- Standard Keypad Wrapper -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
+            android:orientation="vertical">
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnC" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="AC" android:textColor="#42A5F5" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnBrackets" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="( )" android:textColor="#42A5F5" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnPercent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:text="%" android:textColor="#42A5F5" android:textSize="20sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnDivide" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_orange" android:text="÷" android:textColor="#FFFFFF" android:textSize="28sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn7" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="7" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn8" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="8" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn9" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="9" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnMultiply" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_orange" android:text="×" android:textColor="#FFFFFF" android:textSize="28sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn4" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="4" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="5" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn6" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="6" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnMinus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_orange" android:text="-" android:textColor="#FFFFFF" android:textSize="32sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="1" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="2" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="3" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnPlus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_orange" android:text="+" android:textColor="#FFFFFF" android:textSize="28sp" android:textAllCaps="false" />
+            </LinearLayout>
+
+            <!-- Row 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:orientation="horizontal">
+
+                <com.example.calculatorapp.SquareImageButton android:id="@+id/btnDelete" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_top" android:src="@android:drawable/ic_input_delete" android:tint="#42A5F5" android:scaleType="centerInside" android:padding="16dp" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btn0" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="0" android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnDot" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_dark" android:text="." android:textColor="#FFFFFF" android:textSize="24sp" android:textAllCaps="false" />
+                <com.example.calculatorapp.SquareButton android:id="@+id/btnEquals" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_margin="4dp" android:background="@drawable/bg_btn_orange" android:text="=" android:textColor="#FFFFFF" android:textSize="32sp" android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

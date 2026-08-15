@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Date (Top Right, Blue) -->
+    <TextView
+        android:id="@+id/tvHistoryDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textColor="#4285F4"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:text="2026.07.31" />
+
+    <!-- Expression (Middle Right, Gray) -->
+    <TextView
+        android:id="@+id/tvHistoryExpression"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textColor="#A0A0A0"
+        android:textSize="20sp"
+        android:layout_marginTop="8dp"
+        android:letterSpacing="0.1"
+        android:text="262+210-51" />
+
+    <!-- Result (Bottom Right, Black) -->
+    <TextView
+        android:id="@+id/tvHistoryResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:textColor="#555555"
+        android:textSize="24sp"
+        android:layout_marginTop="8dp"
+        android:letterSpacing="0.1"
+        android:text="=421" />
+
+    <!-- Divider Line -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F5F5F6"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

@@ -19,7 +19,6 @@ public class SquareImageButton extends androidx.appcompat.widget.AppCompatImageB
 
     @Override
     protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
-        // Force the height to be equal to the width
-        super.onMeasure(widthMeasureSpec, widthMeasureSpec);
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec);
     }
 }

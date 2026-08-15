@@ -19,7 +19,6 @@ public class SquareButton extends androidx.appcompat.widget.AppCompatButton {
 
     @Override
     protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
-        // Force the height to be equal to the width
         super.onMeasure(widthMeasureSpec, widthMeasureSpec);
     }
 }

@@ -1,0 +1,127 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_sheet_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottom_sheet">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="32dp" />
+
+    <!-- Top Bar -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center_vertical"
+            android:text="Cancel"
+            android:textColor="#E66746"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:background="?attr/selectableItemBackground" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Select currency"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_search_bar"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_search"
+            app:tint="#888888" />
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:background="@null"
+            android:hint="Search"
+            android:textColorHint="#888888"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:singleLine="true"
+            android:imeOptions="actionSearch" />
+    </LinearLayout>
+
+    <!-- Content (List and A-Z Index) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvCurrencies"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="16dp" />
+
+        <!-- A-Z Index -->
+        <LinearLayout
+            android:id="@+id/llAlphabetIndex"
+            android:layout_width="24dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="end|center_vertical"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingVertical="16dp"
+            android:paddingEnd="4dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="B" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="C" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="D" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="F" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="G" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="H" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="I" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="J" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="K" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="L" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="N" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="O" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="P" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Q" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="R" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="U" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="V" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="W" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="X" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Y" android:textSize="10sp" android:textColor="#666666" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Z" android:textSize="10sp" android:textColor="#666666" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -3,13 +3,19 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
+        android:id="@+id/action_scientific"
+        android:title="Scientific"
+        android:icon="@android:drawable/ic_menu_more"
+        app:showAsAction="ifRoom" />
+
+    <item
         android:id="@+id/action_history"
         android:title="History"
         app:showAsAction="never" />
 
     <item
-        android:id="@+id/action_clear_history"
-        android:title="Clear History"
+        android:id="@+id/action_unit_converter"
+        android:title="Unit Converter"
         app:showAsAction="never" />
 
 </menu>

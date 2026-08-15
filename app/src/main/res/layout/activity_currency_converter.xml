@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/windowBackground">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarCurrency"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:titleTextColor="#000000" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <!-- Top Section: Cards and Swap -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="16dp">
+
+            <!-- Stacked Cards -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="16dp">
+
+                <!-- Top Card (USD) -->
+                <LinearLayout
+                    android:id="@+id/cardTopCurrency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_converter_card"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginStart="16dp"
+                    android:clickable="true">
+                    <LinearLayout
+                        android:id="@+id/btnTopCurrencySelector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true">
+                        
+                        <TextView
+                            android:id="@+id/tvTopCurrencyName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="US Dollar USD"
+                            android:textColor="#666666"
+                            android:textSize="14sp" />
+                            
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/ic_chevron_right"
+                            android:layout_marginStart="4dp"
+                            app:tint="#666666" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvTopValueCurrency"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="#FF7043"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+
+                <!-- Bottom Card (INR) -->
+                <LinearLayout
+                    android:id="@+id/cardBottomCurrency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_converter_card"
+                    android:padding="16dp"
+                    android:layout_marginStart="16dp"
+                    android:clickable="true">
+
+                    <LinearLayout
+                        android:id="@+id/btnBottomCurrencySelector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true">
+                        
+                        <TextView
+                            android:id="@+id/tvBottomCurrencyName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Indian Rupee INR"
+                            android:textColor="#666666"
+                            android:textSize="14sp" />
+                            
+                        <ImageView
+                            android:id="@+id/ivMapPin"
+                            android:layout_width="12dp"
+                            android:layout_height="12dp"
+                            android:src="@drawable/ic_location_pin"
+                            android:layout_marginStart="4dp" />
+                            
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/ic_chevron_right"
+                            android:layout_marginStart="2dp"
+                            app:tint="#666666" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvBottomValueCurrency"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="#000000"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Swap Button Card -->
+            <LinearLayout
+                android:layout_width="72dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_converter_card"
+                android:gravity="center"
+                android:layout_marginEnd="16dp"
+                android:clickable="true">
+
+                <ImageView
+                    android:id="@+id/btnSwapCurrency"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_swap_vert"
+                    app:tint="#000000" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Status Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp">
+            
+            <TextView
+                android:id="@+id/tvLastUpdate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Last updated: 07/08/2026, 4:49 pm"
+                android:textColor="#888888"
+                android:textSize="12sp" />
+                
+            <ImageView
+                android:id="@+id/btnRefresh"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_refresh"
+                android:padding="2dp"
+                android:layout_marginStart="8dp"
+                android:clickable="true"
+                app:tint="#888888"
+                android:background="?attr/selectableItemBackgroundBorderless" />
+        </LinearLayout>
+        
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Bottom Section: Light Keypad -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:rowCount="4"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true">
+
+            <!-- Row 1 -->
+            <TextView android:id="@+id/btnDarkKey7" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="7" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey8" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="8" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey9" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="9" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKeyAC" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="AC" android:textSize="20sp" android:gravity="center" android:background="@drawable/bg_keypad_circle_grey" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+
+            <!-- Row 2 -->
+            <TextView android:id="@+id/btnDarkKey4" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="4" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey5" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="5" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey6" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="6" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <ImageView android:id="@+id/btnDarkKeyBack" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:src="@drawable/ic_backspace" android:scaleType="centerInside" android:padding="20dp" android:background="@drawable/bg_keypad_circle_grey" app:tint="#000000" android:clickable="true" android:focusable="true"/>
+
+            <!-- Row 3 -->
+            <TextView android:id="@+id/btnDarkKey1" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="1" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey2" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="2" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey3" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="3" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <View android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" />
+
+            <!-- Row 4 -->
+            <TextView android:id="@+id/btnDarkKey00" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="00" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKey0" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="0" android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/btnDarkKeyDot" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" android:text="." android:textSize="24sp" android:gravity="center" android:background="@drawable/bg_keypad_circle" android:textColor="#000000" android:clickable="true" android:focusable="true"/>
+            <View android:layout_width="0dp" android:layout_columnWeight="1" android:layout_height="72dp" android:layout_margin="8dp" />
+
+        </GridLayout>
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>
